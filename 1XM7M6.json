@@ -1,1 +1,1 @@
-{"id":"1XM7M6","player_x":null,"player_o":"player2","board":"XXXOO----","current_turn":"O","status":"finished","winner":"X","restart_x":false,"restart_o":false,"created_at":1796855786125}
+{"id":"1XM7M6","player_x":null,"player_o":"player2","board":"XXXOO----","current_turn":"O","status":"finished","winner":"X","restart_x":true,"restart_o":false,"created_at":1796855786125}
