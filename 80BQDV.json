@@ -1,1 +1,1 @@
-{"id":"80BQDV","player_x":null,"player_o":"player2","board":"----X----","current_turn":"O","status":"playing","winner":"","restart_x":false,"restart_o":false,"created_at":1796855713652}
+{"id":"80BQDV","player_x":null,"player_o":"player2","board":"O---X----","current_turn":"X","status":"playing","winner":"","restart_x":false,"restart_o":false,"created_at":1796855713652}
