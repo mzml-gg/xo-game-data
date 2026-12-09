@@ -1,1 +1,1 @@
-{"id":"R9YLCC","player_x":null,"player_o":"player2","board":"XXXOO----","current_turn":"O","status":"finished","winner":"X","restart_x":false,"restart_o":false,"created_at":1796855757588}
+{"id":"R9YLCC","player_x":null,"player_o":"player2","board":"XXXOO----","current_turn":"O","status":"finished","winner":"X","restart_x":true,"restart_o":false,"created_at":1796855757588}
